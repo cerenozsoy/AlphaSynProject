@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+
+# Simulation trajectories and checkpoints
+*.dcd
+*.chk
+checkpoint.*
+
+# Generated simulation outputs
+*.log
+*.xml
+
+# Local simulation folders
+single_IDR/alpha_syn_compact/
+single_IDR/alpha_syn_linear/
+
+# Redundant backup
+single_IDR/prepare_example_backup.py
