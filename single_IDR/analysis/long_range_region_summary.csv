@@ -1,0 +1,13 @@
+model,region_1,region_2,mean_contact_weight,number_of_residue_pairs
+alpha_syn_compact,N_terminal_1_60,N_terminal_1_60,0.03369726240634918,1540
+alpha_syn_compact,N_terminal_1_60,NAC_61_95,0.01810513809323311,2090
+alpha_syn_compact,N_terminal_1_60,C_terminal_96_140,0.021159673109650612,2700
+alpha_syn_compact,NAC_61_95,NAC_61_95,0.06378559023141861,465
+alpha_syn_compact,NAC_61_95,C_terminal_96_140,0.017768699675798416,1565
+alpha_syn_compact,C_terminal_96_140,C_terminal_96_140,0.030911102890968323,820
+alpha_syn_linear,N_terminal_1_60,N_terminal_1_60,0.03191078454256058,1540
+alpha_syn_linear,N_terminal_1_60,NAC_61_95,0.007136610336601734,2090
+alpha_syn_linear,N_terminal_1_60,C_terminal_96_140,0.004795475862920284,2700
+alpha_syn_linear,NAC_61_95,NAC_61_95,0.06548445671796799,465
+alpha_syn_linear,NAC_61_95,C_terminal_96_140,0.009031469002366066,1565
+alpha_syn_linear,C_terminal_96_140,C_terminal_96_140,0.020825089886784554,820
